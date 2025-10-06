@@ -1,0 +1,1068 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'roboto',sans-serif;
+    
+}
+
+body {
+    background-color: rgb(14, 14, 14);
+}
+
+.main {
+    background: url(Images/background.jpg);
+    height: 100vh;
+    width: 100vw;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    position: relative;
+}
+
+.main img {
+    width: 275px;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    margin: auto;
+    top: 90px;
+}
+
+.text {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: auto;
+    flex-direction: column;
+}
+
+.text> :nth-child(1) {
+    color: white;
+    font-family: 'Roboto', sans-serif;
+    font-weight: 700;
+    font-size: 48px;
+    margin-top: 150px;
+    line-height: 66px;
+}
+
+.text> :nth-child(2) {
+    color: white;
+    font-family: 'Roboto', sans-serif;
+    font-weight: 700;
+    font-size: 48px;
+    line-height: 66px;
+    margin-bottom: 40px;
+}
+
+.text> :nth-child(3) {
+    color: white;
+    font-family: 'Roboto', sans-serif;
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 26px;
+    margin-bottom: 20px;
+}
+
+.text> :nth-child(4) {
+    color: white;
+    font-family: 'Roboto', sans-serif;
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 26px;
+}
+
+.main button {
+    background-color: #3ea6ff;
+    font-family: 'Roboto', sans-serif;
+    display: flex;
+    justify-content: center;
+    margin: auto;
+    height: 50px;
+    width: 240px;
+    border-radius: 30px;
+    align-items: center;
+    color: rgb(0, 0, 0);
+    border: 0;
+    font-size: 18px;
+    font-weight: 500;
+    margin-top: 50px;
+    cursor: pointer;
+    padding: 20px 10px;
+
+}
+
+.text button:hover{
+    background-color: #5fb4ff;
+}
+
+.text> :nth-child(6) {
+    color: white;
+    font-family: 'Roboto', sans-serif;
+    font-size: 18px;
+    font-weight: 400;
+    margin-top: 40px;
+}
+
+.text> :nth-child(6) span {
+    color: #3ea6ff;
+}
+
+.text> :nth-child(7) {
+    color: #3ea6ff;
+    font-family: 'Roboto', sans-serif;
+    font-weight: 400;
+    font-size: 12px;
+    margin-top: 40px;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.first {
+    display: flex;
+    justify-content: center;
+    color: white;
+    position: relative;
+    width: 80vw;
+    margin: auto;
+    font-family: 'Roboto', sans-serif;
+    font-weight: 400;
+    font-size: 14px;
+    gap: 50px;
+    margin-top: 75px;
+    text-align: center;
+}
+
+.phela {
+    /* border: 2px solid blue; */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+.phela img {
+    width: 150px;
+    padding: 25px;
+}
+
+
+
+.dusra {
+    /* border: 2px solid blue; */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+.dusra img {
+    width: 140px;
+    padding: 25px;
+}
+
+.teesra {
+    /* border: 2px solid blue; */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+.teesra img {
+    width: 100px;
+    padding: 15px;
+}
+
+.teesra p {
+    margin-top: 12px;
+
+}
+
+.chotha {
+    /* border: 2px solid blue; */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+.chotha img {
+    width: 150px;
+    padding: 25px;
+}
+
+.line {
+    font-size: 50px;
+    font-weight: 700;
+    font-family: 'Roboto', sans-serif;
+    line-height: 80px;
+    color: white;
+    width: 70vw;
+    margin: 60px auto;
+}
+
+.second {
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 300px;
+    width: 80vw;
+    margin: auto;
+    gap: 23px;
+}
+
+.second .box1 {
+    height: 80%;
+    width: 33.33%;
+    border-radius: 20px;
+    background-color: rgb(28, 28, 28);
+    padding: 25px;
+}
+
+.box1> :nth-child(1) {
+    margin: 15px;
+    display: flex;
+}
+
+.box1> :nth-child(2) {
+    font-family: 'roboto', sans-serif;
+    font-weight: 700;
+    font-size: 24px;
+    line-height: 32px;
+    color: white;
+    display: flex;
+    margin-left: 50px;
+    margin-top: -43px;
+}
+
+.box1> :nth-child(3) {
+    font-family: 'roboto', sans-serif;
+    background-color: gray;
+    height: 1px;
+    display: flex;
+    width: 300px;
+    margin: 15px 0;
+}
+
+.box1> :nth-child(4) {
+    font-family: 'roboto', sans-serif;
+    line-height: 16px;
+    font-weight: 500;
+    font-size: 12px;
+    color: rgb(170, 170, 170);
+}
+
+.box1> :nth-child(5) {
+    font-family: 'roboto', sans-serif;
+    font-weight: 400;
+    line-height: 28px;
+    color: white;
+    font-size: 20px;
+}
+
+.box1> :nth-child(6) {
+    background-color: #3ea6ff;
+    font-family: 'Roboto', sans-serif;
+    display: flex;
+    justify-content: center;
+    margin: auto;
+    height: 50px;
+    width: 240px;
+    border-radius: 30px;
+    align-items: center;
+    color: rgb(0, 0, 0);
+    border: 0;
+    font-size: 18px;
+    font-weight: 500;
+    margin-top: 30px;
+    cursor: pointer;
+
+}
+
+.box1> :nth-child(6):hover{
+    background-color: #64b5fb;
+}
+
+.second .box2 {
+    height: 90%;
+    width: 33.33%;
+    border-radius: 20px;
+    background-color: rgb(28, 28, 28);
+    padding: 25px;
+    margin-top: 30px;
+    
+
+}
+
+.box2> :nth-child(1) {
+    margin: 15px;
+    display: flex;
+
+}
+
+.box2> :nth-child(2) {
+    font-family: 'Roboto', sans-serif;
+    font-style: normal;
+    font-weight: 700;
+    line-height: 32px;
+    font-size: 24px;
+    color: white;
+    margin-left: 50px;
+    margin-top: -43px;
+
+}
+
+.box2> :nth-child(3) {
+    background-color: gray;
+    height: 1px;
+    display: flex;
+    width: 300px;
+    margin: 15px 0;
+}
+
+.box2> :nth-child(4) {
+    font-family: 'Roboto', sans-serif;
+    font-style: normal;
+    font-weight: 500;
+    line-height: 16px;
+    font-size: 12px;
+    color: rgb(170, 170, 170);
+}
+
+.box2> :nth-child(5) {
+    font-family: 'Roboto', sans-serif;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 28px;
+    font-size: 20px;
+    color: white;
+}
+
+.box2> :nth-child(6) {
+    font-family: 'Roboto', sans-serif;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 16px;
+    font-size: 12px;
+    color: rgb(170, 170, 170);
+}
+
+.box2> :nth-child(7) {
+    color: #3ea6ff;
+    font-style: normal;
+    font-size: 12px;
+    line-height: 16px;
+    font-weight: 400;
+    font-family: 'Roboto', sans-serif;
+    text-decoration: none;
+}
+
+
+.box2> :nth-child(8) {
+    background-color: #34a0ff55;
+    font-family: 'Roboto', sans-serif;
+    display: flex;
+    justify-content: center;
+    margin: auto;
+    height: 50px;
+    width: 240px;
+    border-radius: 30px;
+    align-items: center;
+    color: rgb(62,166,255);
+    border: 0;
+    font-size: 18px;
+    font-weight: 500;
+    margin-top: 20px;
+    cursor: pointer;
+}
+
+.box2>  :nth-child(8) > a{
+    text-decoration: none;
+    color: rgb(62, 166, 255);
+    display: block;
+}
+
+.box2> :nth-child(8):hover{
+    background-color: rgba(100, 100, 100, 0.462);
+}
+
+.second .box3 {
+    height: 80%;
+    width: 33.33%;
+    border-radius: 20px;
+    background-color: rgb(28, 28, 28);
+    padding: 25px;
+}
+
+.box3> :nth-child(1) {
+    margin: 15px;
+    display: flex;
+}
+
+.box3> :nth-child(2) {
+    font-family: 'Roboto', sans-serif;
+    font-style: normal;
+    font-weight: 700;
+    line-height: 32px;
+    font-size: 24px;
+    color: white;
+    margin-left: 50px;
+    margin-top: -43px;
+}
+
+.box3> :nth-child(3) {
+    background-color: gray;
+    height: 1px;
+    display: flex;
+    width: 300px;
+    margin: 15px 0;
+}
+
+.box3> :nth-child(4) {
+    font-family: 'Roboto', sans-serif;
+    font-style: normal;
+    font-weight: 500;
+    line-height: 16px;
+    font-size: 12px;
+    color: rgb(170, 170, 170);
+}
+
+.box3> :nth-child(5) {
+    font-family: 'Roboto', sans-serif;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 28px;
+    font-size: 20px;
+    color: white;
+}
+
+.box3> :nth-child(6) {
+    font-family: 'Roboto', sans-serif;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 32px;
+    font-size: 12px;
+    color: rgb(170, 170, 170);
+    width: 370px;
+}
+
+.box3> :nth-child(6) a {
+    color: #3ea6ff;
+    text-decoration: none;
+}
+
+.box3> :nth-child(7) {
+    color: rgb(62, 166, 255);
+    background-color: #3ea5ff4e;
+    font-family: 'Roboto', sans-serif;
+    display: flex;
+    justify-content: center;
+    margin: auto;
+    height: 50px;
+    width: 240px;
+    border-radius: 30px;
+    align-items: center;
+    
+    border: 0;
+    font-size: 18px;
+    font-weight: 500;
+    margin-top: 9px;
+    cursor: pointer;
+    
+}
+
+.box3>  :nth-child(7) > a{
+    text-decoration: none;
+    color: rgb(62, 166, 255);
+    display: block;
+}
+
+.box3> :nth-child(7):hover{
+    background-color: rgba(100, 100, 100, 0.462);
+}
+
+.again {
+    width: 80vw;
+    margin-left: 227px;
+}
+
+.third {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    width: 80vw;
+    margin: auto;
+    margin-bottom: 50px;
+}
+
+.third img {
+    padding: 30px;
+}
+
+.third :nth-child(1) {
+    display: flex;
+    flex-direction: column;
+    font-size: 36px;
+    font-weight: 700;
+    font-style: normal;
+    line-height: 50px;
+    font-family: 'Roboto', sans-serif;
+    margin-bottom: 15px;
+}
+
+.third :nth-child(2) {
+    display: flex;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 22px;
+    font-style: normal;
+    color: rgb(170, 170, 170);
+}
+
+.fourth {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    width: 80vw;
+    margin: auto;
+    margin-bottom: 50px;
+}
+
+.fourth img {
+    padding: 50px;
+    width: 660px;
+}
+
+.fourth span {
+    margin-bottom: 15px;
+}
+
+.fourth :nth-child(2) {
+    display: flex;
+    flex-direction: column;
+    font-size: 36px;
+    font-weight: 700;
+    font-style: normal;
+    line-height: 50px;
+    font-family: 'Roboto', sans-serif;
+    margin-bottom: 15px;
+}
+
+.fourth :nth-child(2) div {
+    display: flex;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 22px;
+    font-style: normal;
+    color: rgb(170, 170, 170);
+}
+
+.fifth {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    width: 80vw;
+    margin: auto;
+    margin-bottom: 50px;
+}
+
+.fifth img {
+    padding: 50px;
+    width: 660px;
+}
+
+.fifth :nth-child(1) {
+    display: flex;
+    flex-direction: column;
+    font-size: 36px;
+    font-weight: 700;
+    font-style: normal;
+    line-height: 50px;
+    font-family: 'Roboto', sans-serif;
+    margin-bottom: 15px;
+}
+
+.fifth :nth-child(2) {
+    display: flex;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 22px;
+    font-style: normal;
+    color: rgb(170, 170, 170);
+}
+
+.app{
+    height: 500px;
+    width: 80vw;
+    margin: auto;
+    display: flex;
+    border-radius: 30px;
+    color: white;
+    align-items: center;
+    justify-content: center;
+    background: url(Images/background2.jpg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+
+}
+
+.app img{
+    width: 50%;
+    height: 100%;
+    border-radius: 0 30px 30px 0;
+}
+
+.inside> :nth-child(2){
+    font-family: 'Roboto',sans-serif;
+    font-size: 36px;
+    line-height: 32px;
+    font-weight: 700;
+    font-style: normal;
+    margin-bottom: 20px;
+}
+
+.inside> :nth-child(3){
+    font-family: 'Roboto',sans-serif;
+    font-size: 14px;
+    line-height: 20px;
+    font-weight: 400;
+    font-style: normal;
+}
+
+.inside{
+    display: flex;
+    flex-direction: column;
+    padding: 30px;
+}
+
+.inside span{
+    width: 280px;
+    margin-bottom: 20px;
+}
+
+.returns{
+    width: 32vw;
+}
+
+.prepaid{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    flex-direction: column;
+
+}
+
+.prepaid p{
+    font-family: 'Roboto',sans-serif;
+    font-size: 18px;
+    line-height: 26px;
+    font-weight: 400;
+    color: white;
+}
+
+.prepaid button{
+    background-color: #3ea6ff;
+    font-family: 'Roboto', sans-serif;
+    display: flex;
+    justify-content: center;
+    margin: auto;
+    height: 50px;
+    width: 240px;
+    border-radius: 30px;
+    align-items: center;
+    color: rgb(0, 0, 0);
+    border: 0;
+    font-size: 18px;
+    font-weight: 500;
+    margin-top: 50px;
+    cursor: pointer;
+    
+}
+
+.prepaid button:hover{
+    background-color: #60b4fd;
+}
+
+.prepaid a{
+    color: #3ea6ff;
+    font-family: 'Roboto', sans-serif;
+    font-weight: 400;
+    font-size: 12px;
+    margin-top: 40px;
+    text-decoration: none;
+}
+
+.popup{
+    color: white;
+    font-family: 'Roboto',sans-serif;
+    background-color: #212121;
+    margin: 0 auto ;
+    height: 90vh;
+    width: 30vw;
+    justify-content: center;
+    border-radius: 10px;
+    flex-direction: column;
+    position: fixed;
+    display: flex;
+    /* transition: all 0.3s ease ; */
+    visibility: hidden;
+    transform: translate(-50% , -50%) scale(0.1);
+    z-index: 1000;
+    top: 50%;
+    left: 50%;
+
+}
+
+.popup.open-popup{
+    visibility: visible;
+    transform: translate(-50% , -50%) scale(1);
+} 
+
+.popup header{
+    height: 70px;
+    width: 30vw;
+    position: sticky;
+    z-index: 10;
+    padding: 10px;
+    top: 0;
+    
+}
+
+.popup header img{
+    left: 370px;
+    top: 15px;
+    position: relative;
+}
+
+.popup header img:hover{
+    background-color: rgba(128, 128, 128, 0.5);
+    border-radius: 50%;
+    border: 8px solid rgba(128, 128, 128, 0.026);
+    margin: -8px;
+}
+
+.popup main{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    overflow-y: scroll;
+    overflow-x: hidden;
+    padding: 10px;
+    flex: 1;
+}
+    ::-webkit-scrollbar {
+    width: 12px;
+  }
+  
+  ::-webkit-scrollbar-thumb {
+    background-color: #9d9797; /* Dark color for the thumb */
+    border-radius: 6px;
+  }
+  
+  ::-webkit-scrollbar-track {
+    background-color: #222; /* Dark color for the track */
+  }
+
+.mains> :first-child{
+    font-size: 32px;
+    line-height: 50px;
+    font-weight: 700;
+    margin: 0px auto 20px;
+
+}
+
+.mains> :nth-child(2){
+    font-size: 20px;
+    font-weight: 700;
+    line-height: 28px;
+}
+
+.mains> :nth-child(3){
+    font-size: 12px;
+    font-weight: 400;
+    color: rgb(170, 170, 170);
+}
+
+.mains> :nth-child(4){
+    color: #3ea6ff;
+    font-family: 'Roboto', sans-serif;
+    font-weight: 400;
+    font-size: 12px;
+    margin-top: 40px;
+    text-decoration: none;
+    margin-bottom: 12px;
+}
+
+.plans{
+    display: flex;
+    height: 300px;
+    width: 28vw;
+    flex-direction: column;
+}
+
+.year{
+    display: flex;
+    border: 1px solid grey;
+    border-radius: 10px;
+    flex-direction: column;
+    height: 80px;
+    width: 25vw;
+    margin: auto;
+}
+
+.year> :nth-child(1){
+    height: 20px;
+    width: 20px;
+    border-radius: 50%;
+    border: 1px solid grey;
+    position: relative;
+    top: 28px;
+    left: 10px;
+}
+
+.year> :nth-child(2){
+    font-weight: 400;
+    font-size: 12px;
+    color: rgb(170, 170, 170);
+    position: relative;
+    top: -5px;
+    left: -100px;
+}
+
+.year> :nth-child(3){
+    font-weight: 700;
+    font-size: 18px;
+    position: relative;
+    left: -90px;
+    top: -7px;
+    
+}
+
+.year> :nth-child(4){
+    font-size: 14px;
+    font-weight: 400;
+    position: relative;
+    left: -95px;
+    top: -7px;
+}
+
+.months{
+    display: flex;
+    justify-content: center;
+    border: 1px solid grey;
+    border-radius: 10px;
+    flex-direction: column;
+    height: 80px;
+    width: 25vw;
+    margin: auto;
+}
+
+.months> :nth-child(1){
+    height: 20px;
+    width: 20px;
+    border-radius: 50%;
+    border: 1px solid grey;
+    position: relative;
+    top: 22px;
+    left: 10px;
+    
+}
+
+.months> :nth-child(2){
+    font-weight: 700;
+    font-size: 18px;
+    position: relative;
+    left: -90px;
+    top: -7px;
+}
+
+.months> :nth-child(3){
+    font-weight: 400;
+    font-size: 14px;
+    position: relative;
+    left: -100px;
+    top: -7px;
+}
+
+.days{
+    display: flex;
+    border: 1px solid grey;
+    border-radius: 10px;
+    flex-direction: column;
+    height: 80px;
+    width: 25vw;
+    margin: auto;
+}
+
+.days> :nth-child(1){
+    height: 20px;
+    width: 20px;
+    border-radius: 50%;
+    border: 1px solid grey;
+    position: relative;
+    top: 28px;
+    left: 10px;
+}
+
+.days> :nth-child(2){
+    font-weight: 700;
+    font-size: 18px;
+    position: relative;
+    left: -90px;
+}
+
+.days> :nth-child(3){
+    font-weight: 400;
+    font-size: 14px;
+    position: relative;
+    left: -95px;
+}
+
+
+.mains> :nth-child(6){
+    font-weight: 700;
+    font-size: 20px;
+    margin-top: 20px;
+
+}
+
+.mains> :nth-child(7){
+    font-weight: 400;
+    font-size: 12px;
+    color: rgb(170,170,170);
+}
+
+.mains> :nth-child(8){
+    color: #3ea6ff;
+    font-family: 'Roboto', sans-serif;
+    font-weight: 400;
+    font-size: 12px;
+    margin-top: 40px;
+    text-decoration: none;
+}
+
+.plan{
+    display: flex;
+    border: 1px solid grey;
+    border-radius: 10px;
+    flex-direction: column;
+    height: 80px;
+    width: 25vw;
+    margin: auto;
+    margin-top: 20px;
+}
+
+.plan> :nth-child(1){
+    height: 20px;
+    width: 20px;
+    border-radius: 50%;
+    border: 1px solid grey;
+    position: relative;
+    top: 28px;
+    left: 10px;
+}
+
+.plan> :nth-child(2){
+    font-weight: 700;
+    font-size: 18px;
+    position: relative;
+    left: -80px;
+}
+
+.plan> :nth-child(3){
+    font-weight: 400;
+    font-size: 14px;
+    position: relative;
+    left: -75px;
+}
+
+.lastbuttons{
+    bottom: 0;
+    position: sticky;
+    z-index: 10;
+    padding: 10px;
+    display: flex;
+    height: 100px;
+
+}
+
+.lastbuttons> :nth-child(1) {
+    background-color: #3ea5ff4e;
+    font-family: 'Roboto', sans-serif;
+    display: flex;
+    justify-content: center;
+    margin: 12px;
+    height: 50px;
+    width: 100px;
+    border-radius: 30px;
+    align-items: center;
+    color: rgb(62, 166, 255);
+    border: 0;
+    font-size: 18px;
+    font-weight: 500;
+    cursor: pointer;
+    margin-left: 190px;
+}
+
+.lastbuttons> :nth-child(1):hover{
+    background-color: rgba(100, 100, 100, 0.462);
+}
+
+.lastbuttons> :nth-child(2){
+    background-color: #3ea6ff;
+    font-family: 'Roboto', sans-serif;
+    display: flex;
+    justify-content: center;
+    margin: 12px;
+    height: 50px;
+    width: 100px;
+    border-radius: 30px;
+    align-items: center;
+    color: rgb(0, 0, 0);
+    border: 0;
+    font-size: 18px;
+    font-weight: 500;
+    cursor: pointer;
+    
+}
+
+.lastbuttons> :nth-child(2):hover{
+    background-color: #60b4fd;
+}
+
+.lastbuttons> :nth-child(2) > a{
+    text-decoration: none;
+    color: rgb(0, 0, 0);
+}
+
+.overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  height: 100vh;
+  width: 100vw;
+  background-color: rgba(0, 0, 0, 0.47); 
+  visibility: hidden;
+  opacity: 0;
+  transition: all 0.3s ease;
+  z-index: 999;
+}
+
+.overlay.show {
+  visibility: visible;
+  opacity: 1;
+}
+
+
+
+
